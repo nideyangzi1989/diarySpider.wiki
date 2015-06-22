@@ -3,3 +3,6 @@
 * [requests](http://requests-docs-cn.readthedocs.org/zh_CN/latest/index.html)
 * [Beautiful Soup 4](http://www.crummy.com/software/BeautifulSoup/bs4/doc/index.zh.html)
 * [pymongo](http://api.mongodb.org/python/current/)
+
+####Note
+数据在存入mongoDB时进行了b64encode编码,所以使用是需要b64decode解码
