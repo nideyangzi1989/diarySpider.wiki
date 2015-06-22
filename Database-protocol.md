@@ -1,7 +1,7 @@
 <pre>
 user:
 {
-    userID      : string
+    userid      : string
     username    : string
     joindate    : date
     description : string
