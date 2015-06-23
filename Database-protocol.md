@@ -11,15 +11,15 @@ user:
 
 diary:
 {
-    diaryID   : string
-    notebookID : string
-    notebookName : string
-    context   : string
-    img    : string
-    userID  : string
-    userName : string
-    create_date : date
-    create_time : time
-    comments: list  [ {userID,comment_content}, {userID,comment_content}, ... ]
+    diaryid      : string
+    notebookid   : string
+    notebookname : string
+    context      : string
+    img          : string
+    userid       : string
+    username     : string
+    create_date  : date
+    create_time  : time
+    comments: list  [ {userid,comment_content}, {userid,comment_content}, ... ]
 }
 <pre>
